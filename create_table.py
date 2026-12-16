@@ -1,12 +1,12 @@
 import pandas as pd
 
 data = {
-    'Имя': ['Анна', 'Борис', 'Виктор'],
-    'Возраст': [25, 30, 35],
-    'Город': ['Москва', 'Питер', 'Казань'],
+    'Name': ['Anna', 'Boris', 'Viktor'],
+    'Age': [25, 30, 35],
+    'City': ['Moscow', 'Saint Petersburg', 'Kazan'],
 }
 
 df = pd.DataFrame(data)
 
-# Сохраняем в Excel
-df.to_excel('сотрудники.xlsx', index=False)
+# Save to Excel
+df.to_excel('employees.xlsx', index=False)
