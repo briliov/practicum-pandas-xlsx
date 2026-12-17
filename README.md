@@ -1,13 +1,13 @@
-# Python Analytics & Excel Automation Practice
+# Practicum Pandas & XLSX Practice
 
-A structured practice repository covering in-memory tabular data manipulation with **Pandas (3.1+)** and automated Excel report generation, styling, and visualization using **XlsxWriter** and **OpenPyXL**.
+A structured practice repository covering tabular data manipulation with **Pandas (3.1+)** and automated Excel report generation, styling, and visualization using **XlsxWriter** and **OpenPyXL**.
 
 ---
 
 ## Repository Structure
 
 ```text
-practicum-python-analytics-practice/
+practicum-pandas-xlsx/
 ├── examples/
 │   ├── pandas/                             # Tabular data manipulation, filtering & cleaning
 │   │   ├── create_table.py
