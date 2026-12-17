@@ -1,3 +1,5 @@
+"""Create and close an XlsxWriter workbook safely using a context manager."""
+
 import xlsxwriter
 from xlsxwriter.workbook import Workbook
 from xlsxwriter.worksheet import Worksheet

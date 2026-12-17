@@ -1,3 +1,5 @@
+"""Write multiple DataFrames to separate Excel worksheets using ExcelWriter."""
+
 import pandas as pd
 
 # Create several tables

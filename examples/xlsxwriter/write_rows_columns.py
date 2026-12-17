@@ -1,3 +1,5 @@
+"""Write entire rows and columns in bulk using write_row() and write_column()."""
+
 import xlsxwriter
 from xlsxwriter.workbook import Workbook
 from xlsxwriter.worksheet import Worksheet

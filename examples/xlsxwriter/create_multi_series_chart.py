@@ -1,3 +1,5 @@
+"""Compare multiple data series side by side on a single column chart."""
+
 from typing import cast
 
 import xlsxwriter

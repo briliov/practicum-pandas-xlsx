@@ -1,3 +1,5 @@
+"""Add and insert new columns into a DataFrame using assignment, insert, apply, and assign."""
+
 import pandas as pd
 
 # Read the previously created file

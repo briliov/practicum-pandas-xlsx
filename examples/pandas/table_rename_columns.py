@@ -1,3 +1,5 @@
+"""Rename DataFrame columns selectively, by index overwrite, and via string methods."""
+
 import pandas as pd
 
 # Read the existing file with English column names

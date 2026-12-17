@@ -1,3 +1,5 @@
+"""Write cell values using both Excel A1 notation and zero-based (row, col) indices."""
+
 import xlsxwriter
 
 # Create workbook and worksheet

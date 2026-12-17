@@ -1,3 +1,5 @@
+"""Export a Pandas DataFrame and apply native XlsxWriter styles with type annotations."""
+
 import pandas as pd
 from xlsxwriter.format import Format
 from xlsxwriter.workbook import Workbook

@@ -1,3 +1,5 @@
+"""Combine a column chart and a line chart into a single combo chart via combine()."""
+
 from typing import cast
 
 import xlsxwriter

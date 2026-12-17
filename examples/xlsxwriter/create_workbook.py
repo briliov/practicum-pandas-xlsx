@@ -1,3 +1,5 @@
+"""Initialize a new Excel workbook, add a worksheet, and save it via close()."""
+
 import xlsxwriter
 
 # Create a new workbook (file)

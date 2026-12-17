@@ -1,3 +1,5 @@
+"""Configure worksheet column widths in characters to prevent text truncation."""
+
 import xlsxwriter
 from xlsxwriter.workbook import Workbook
 from xlsxwriter.worksheet import Worksheet

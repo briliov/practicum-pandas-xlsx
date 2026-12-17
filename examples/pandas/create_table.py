@@ -1,3 +1,5 @@
+"""Create a basic DataFrame from a dictionary and export it to Excel."""
+
 import pandas as pd
 
 data = {

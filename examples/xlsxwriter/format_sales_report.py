@@ -1,3 +1,5 @@
+"""Build a formatted sales report with HEX colors, borders, number formats, and SUM formulas."""
+
 import xlsxwriter
 from xlsxwriter.format import Format
 from xlsxwriter.workbook import Workbook

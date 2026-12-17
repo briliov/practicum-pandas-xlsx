@@ -1,3 +1,5 @@
+"""Create a line trend chart with custom line styling and circular data markers."""
+
 from typing import cast
 
 import xlsxwriter

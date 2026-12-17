@@ -1,3 +1,5 @@
+"""Build a pie chart with values, automatic percentages, category labels, and a legend."""
+
 from typing import cast
 
 import xlsxwriter

@@ -1,3 +1,5 @@
+"""Remove columns and rows in Pandas 3.1+ and filter records with boolean masks."""
+
 import pandas as pd
 
 # Read the updated file

@@ -1,3 +1,5 @@
+"""Generate a dynamic column chart using zero-based Python coordinate lists."""
+
 import xlsxwriter
 from xlsxwriter.chart_column import ChartColumn
 from xlsxwriter.workbook import Workbook

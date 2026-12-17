@@ -1,3 +1,5 @@
+"""Append single and multiple rows to a DataFrame using concat and loc."""
+
 import pandas as pd
 
 # Read the existing file (columns: Name, Age, City)
